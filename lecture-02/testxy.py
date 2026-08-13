@@ -1,0 +1,9 @@
+x = 4
+y = 400
+print('x + y =' ,x+y)
+print('x - y =' , x-y)
+print('x * y =' ,x*y)
+print('x / y =' ,x/y)
+print('x % y =' , x%y)
+print('x // y =' , x//y)
+print('x ** y =', x**y)

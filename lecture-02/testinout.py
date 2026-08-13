@@ -1,0 +1,5 @@
+first_name = input('Enter your first name: ')
+last_name = input('Enter your last name: ')
+print('Fuck you', first_name, last_name)
+age = int(input('Enter your age: '))
+print('you kinna old', first_name, age, 'years')
